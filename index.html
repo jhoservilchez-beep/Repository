@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resumen Integrador - Análisis de Datos | Jhoser Vilchez</title>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --secondary: #0284c7;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #ffffff;
+      padding: 3rem 1.5rem;
+      text-align: center;
+    }
+    header p.uni {
+      font-size: 0.9rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      opacity: 0.9;
+      margin-bottom: 0.5rem;
+    }
+    header h1 {
+      font-size: 2.1rem;
+      margin-bottom: 0.6rem;
+    }
+    header p.sub {
+      max-width: 720px;
+      margin: 0 auto;
+      font-size: 1.05rem;
+      opacity: 0.95;
+    }
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+    .info-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    }
+    .info-box span {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .info-box strong {
+      font-size: 0.98rem;
+      color: var(--primary);
+    }
+    h2.section-title {
+      font-size: 1.5rem;
+      color: var(--primary);
+      margin-bottom: 1.25rem;
+      border-left: 4px solid var(--secondary);
+      padding-left: 0.75rem;
+    }
+    .unit-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.6rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 4px 10px rgba(15, 23, 42, 0.04);
+    }
+    .unit-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.85rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.75rem;
+    }
+    .unit-header h3 {
+      color: var(--primary);
+      font-size: 1.2rem;
+    }
+    .badge {
+      background: #e0f2fe;
+      color: var(--secondary);
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+    }
+    .unit-card ul {
+      margin: 0.75rem 0 1rem 1.25rem;
+    }
+    .unit-card li {
+      margin-bottom: 0.4rem;
+    }
+    pre {
+      background: #0f172a;
+      color: #f1f5f9;
+      padding: 1rem;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: 0.88rem;
+      margin-top: 0.75rem;
+    }
+    .conclusion {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 12px;
+      padding: 1.6rem;
+      margin-top: 2rem;
+    }
+    .conclusion h3 {
+      color: var(--primary);
+      margin-bottom: 0.65rem;
+    }
+    .btn-pdf {
+      display: inline-block;
+      margin-top: 1.25rem;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.7rem 1.3rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .btn-pdf:hover {
+      background: var(--secondary);
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <p class="uni">Universidad Tecnológica del Perú (UTP) · Contabilidad</p>
+    <h1>Análisis de Datos (10000040CF)</h1>
+    <p class="sub">Síntesis académica de las cuatro unidades del curso: programación en Python, manipulación con NumPy y Pandas, visualización con Matplotlib y Seaborn, y paneles en Google Looker Studio.</p>
+  </header>
+
+  <main class="container">
+    <section class="info-grid">
+      <div class="info-box"><span>Estudiante</span><strong>Jhoser Nicolas Vilchez Huachaca</strong></div>
+      <div class="info-box"><span>Docente</span><strong>Jhon Edward Requejo Mejía</strong></div>
+      <div class="info-box"><span>Sección / Ciclo</span><strong>38016 · Agosto 2026</strong></div>
+      <div class="info-box"><span>Repositorio</span><strong>resumen-curso-vilchez</strong></div>
+    </section>
+
+    <h2 class="section-title">Síntesis por Unidades</h2>
+
+    <!-- UNIDAD 1 -->
+    <article class="unit-card">
+      <div class="unit-header">
+        <h3>Unidad 1: Introducción al lenguaje de programación Python</h3>
+        <span class="badge">Semanas 1 – 4</span>
+      </div>
+      <p>Bases de programación en <strong>Google Colab</strong> y <strong>Visual Studio Code</strong> para automatizar cálculos contables y validaciones operativas.</p>
+      <ul>
+        <li><strong>Fundamentos:</strong> Variables, tipos de datos (<code>int</code>, <code>float</code>, <code>str</code>, <code>bool</code>, <code>list</code>) y operadores aritméticos y lógicos.</li>
+        <li><strong>Estructuras de control:</strong> Condicionales (<code>if-elif-else</code>) y bucles (<code>for</code>, <code>while</code>).</li>
+        <li><strong>Modularidad:</strong> Creación de funciones reutilizables con <code>def</code> y <code>return</code> para automatizar procesos contables.</li>
+      </ul>
+      <pre><code>def validar_detraccion(importe_servicio):
+    detraccion = round(importe_servicio * 0.10, 2)
+    prioridad = "Autorización de Tesorería" if importe_servicio >= 3500 else "Pago Automático"
+    return detraccion, prioridad</code></pre>
+    </article>
+
+    <!-- UNIDAD 2 -->
+    <article class="unit-card">
+      <div class="unit-header">
+        <h3>Unidad 2: Manipulación de Datos con Python</h3>
+        <span class="badge">Semanas 5 – 8</span>
+      </div>
+      <p>Tratamiento, limpieza y transformación de bases de datos en Excel y CSV mediante <strong>NumPy</strong> y <strong>Pandas</strong> antes del cierre contable.</p>
+      <ul>
+        <li><strong>NumPy y Pandas:</strong> Uso de arreglos <code>ndarray</code>, <code>Series</code> y <code>DataFrame</code> para organizar registros.</li>
+        <li><strong>Limpieza de datos:</strong> Detección e imputación de valores nulos (<code>isnull()</code>, <code>fillna()</code>, <code>dropna()</code>) y eliminación de duplicados (<code>drop_duplicates()</code>).</li>
+        <li><strong>Agregación:</strong> Filtrado múltiple y resúmenes por categoría con <code>groupby()</code> (<code>sum</code>, <code>mean</code>, <code>median</code>).</li>
+      </ul>
+      <pre><code>catalogo = pd.read_excel("inventario_almacen.xlsx").drop_duplicates()
+catalogo["costo_unit"] = catalogo["costo_unit"].fillna(catalogo["costo_unit"].median())
+consolidado = catalogo.groupby("fabricante", as_index=False).agg(unidades=("cantidad", "sum"))</code></pre>
+    </article>
+
+    <!-- UNIDAD 3 -->
+    <article class="unit-card">
+      <div class="unit-header">
+        <h3>Unidad 3: Visualización de Datos con Python</h3>
+        <span class="badge">Semanas 9 – 12</span>
+      </div>
+      <p>Conversión de datos depurados en gráficos claros con <strong>Matplotlib</strong> y <strong>Seaborn</strong> para identificar tendencias y comparar sedes o periodos.</p>
+      <ul>
+        <li><strong>Gráficos base (Matplotlib):</strong> Gráficos de barras, líneas, dispersión y circulares con etiquetas numéricas directas y exportación en alta resolución (<code>dpi=300</code>).</li>
+        <li><strong>Visualización estadística (Seaborn):</strong> Histogramas con densidad (<code>histplot</code>), diagramas de caja (<code>boxplot</code>) y mapas de calor de correlación (<code>heatmap</code>).</li>
+      </ul>
+      <pre><code>sns.set_theme(style="whitegrid")
+ax.bar(x - 0.17, div_norte, width=0.34, label="Sede Norte (miles S/)", color="#1e3a8a")
+ax.bar(x + 0.17, div_sur, width=0.34, label="Sede Sur (miles S/)", color="#0284c7")</code></pre>
+    </article>
+
+    <!-- UNIDAD 4 -->
+    <article class="unit-card">
+      <div class="unit-header">
+        <h3>Unidad 4: Creación de informes y paneles de datos</h3>
+        <span class="badge">Semanas 13 – 18</span>
+      </div>
+      <p>Diseño de tableros de control interactivos en <strong>Google Looker Studio</strong> conectados a Google Sheets y archivos Excel/CSV.</p>
+      <ul>
+        <li><strong>Campos calculados y lógica CASE:</strong> Creación de métricas derivadas y clasificación dinámica de márgenes de rentabilidad.</li>
+        <li><strong>KPIs e interactividad:</strong> Uso de Scorecards, gráficos de evolución temporal, rankings y filtros dinámicos por fecha o categoría.</li>
+      </ul>
+      <pre><code>CASE
+  WHEN (Ingresos - Costos) / Ingresos >= 0.28 THEN "Rentabilidad Alta"
+  WHEN (Ingresos - Costos) / Ingresos >= 0.14 THEN "Rentabilidad Media"
+  ELSE "Rentabilidad Crítica"
+END</code></pre>
+    </article>
+
+    <!-- CONCLUSIÓN -->
+    <section class="conclusion">
+      <h3>Conclusión Personal</h3>
+      <p>Este curso me permitió comprender que la programación y el análisis de datos fortalecen directamente el desempeño en el área de <strong>Contabilidad</strong>. Con Pandas, Matplotlib, Seaborn y Google Looker Studio hoy optimizo tareas repetitivas, depuro información financiera con mayor seguridad y presento indicadores visuales claros para la toma de decisiones.</p>
+      <a class="btn-pdf" href="RESUMEN%20ANALISIS%20DE%20DATOS.pdf" target="_blank">Ver documento resumen completo (PDF)</a>
+    </section>
+  </main>
+
+  <footer>
+    Trabajo Integrador Individual · Jhoser Nicolas Vilchez Huachaca · Diciembre 2026
+  </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
